@@ -1,0 +1,14 @@
+AndroidApp/
+├── build.gradle
+├── settings.gradle
+├── gradle.properties
+├── app/
+│   ├── build.gradle
+│   ├── src/main/AndroidManifest.xml
+│   ├── src/main/res/layout/activity_main.xml
+│   ├── src/main/res/values/strings.xml
+│   ├── src/main/java/com/heroes/simpleapp/MainActivity.java
+│   ├── src/main/assets/www/index.html
+│   ├── src/main/assets/www/style.css
+│   ├── src/main/assets/www/app.js
+│   └── src/test/java/com/heroes/simpleapp/SimpleTest.java

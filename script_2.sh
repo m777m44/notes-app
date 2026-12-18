@@ -1,0 +1,2 @@
+cd AndroidApp
+gradle wrapper --gradle-version 8.2

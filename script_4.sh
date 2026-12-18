@@ -1,0 +1,1 @@
+aapt2 dump badging app/build/outputs/apk/debug/app-debug.apk | head -n 5
