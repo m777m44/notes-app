@@ -1,10 +1,10 @@
-# notes-app
+# quiz-app-file-manager
 
 Built, merged, and packaged automatically with **HEROESGPT**.
 
-- **Package:** `com.heroes.notes_app`
+- **Package:** `com.heroes.quiz_app_manager`
 - **Type:** ANDROID_NATIVE
-- **Merged Files:** 19
+- **Merged Files:** 37
 
 ## Files
 - `notes.txt` (TEXT · 14 lines · 551 B)
@@ -26,6 +26,24 @@ Built, merged, and packaged automatically with **HEROESGPT**.
 - `script_4.sh` (SHELL · 1 line · 72 B)
 - `script_5.sh` (SHELL · 1 line · 56 B)
 - `app/src/main/AndroidManifest.xml` (XML · 27 lines · 1.0 KB)
+- `AndroidApp/build.gradle` (GRADLE · 20 lines · 306 B)
+- `AndroidApp/settings.gradle` (GRADLE · 25 lines · 488 B)
+- `AndroidApp/gradle.pro` (PROGUARD · 4 lines · 137 B)
+- `AndroidApp/app/build.gradle` (GRADLE · 39 lines · 810 B)
+- `AndroidApp/app/src/main/AndroidManifest.xml` (XML · 27 lines · 1.0 KB)
+- `AndroidApp/app/src/main/res/layout/activity_main.xml` (XML · 5 lines · 220 B)
+- `AndroidApp/app/src/main/res/values/strings.xml` (XML · 3 lines · 72 B)
+- `AndroidApp/app/src/main/java/com/heroes/simpleapp/MainActivity.java` (JAVA · 66 lines · 1.8 KB)
+- `AndroidApp/app/src/main/assets/www/index.html` (HTML · 35 lines · 1.1 KB)
+- `AndroidApp/app/src/main/assets/www/style.css` (CSS · 317 lines · 7.0 KB)
+- `AndroidApp/app/src/main/assets/www/app.js` (JS · 246 lines · 7.9 KB)
+- `AndroidApp/app/src/test/java/com/heroes/simpleapp/SimpleTest.java` (JAVA · 12 lines · 281 B)
+- `AndroidApp/build-apk.sh` (SHELL · 22 lines · 592 B)
+- `script.sh` (SHELL · 55 lines · 1.8 KB)
+- `script_2.sh` (SHELL · 39 lines · 1.5 KB)
+- `script_3.sh` (SHELL · 1 line · 22 B)
+- `notes.txt` (TEXT · 1 line · 54 B)
+- `script_4.sh` (SHELL · 4 lines · 319 B)
 
 ## Automatic APK Build & Publishing
 Every push to `main` runs GitHub Actions (`.github/workflows/build-apk.yml`), builds a signed Android APK, and publishes it to **GitHub Releases**.

@@ -35,19 +35,19 @@ jobs:
           gradle assembleRelease --no-daemon
           APK="app/build/outputs/apk/release/app-release.apk"
           "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --verbose "$APK"
-          cp "$APK" "/tmp/notes-app.apk"
+          cp "$APK" "/tmp/quiz-app-manager.apk"
           cp "$APK" "/tmp/app-release.apk"
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: notes-app-apk
-          path: /tmp/notes-app.apk
+          name: quiz-app-manager-apk
+          path: /tmp/quiz-app-manager.apk
       - name: Publish GitHub Release (Latest)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="v1.0.${GITHUB_RUN_NUMBER}"
-          SHA=$(sha256sum "/tmp/notes-app.apk" | awk '{print $1}')
-          NOTES="Built & published automatically by **HEROESGPT**.\n\n- **APK:** notes-app.apk\n- **SHA-256:** \`${SHA}\`\n\n© 2026 HEROESGPT"
-          gh release create "$TAG" "/tmp/notes-app.apk" "/tmp/app-release.apk" \
-            --title "notes-app ${TAG}" --notes "$(echo -e "$NOTES")" --latest
+          SHA=$(sha256sum "/tmp/quiz-app-manager.apk" | awk '{print $1}')
+          NOTES="Built & published automatically by **HEROESGPT**.\n\n- **APK:** quiz-app-manager.apk\n- **SHA-256:** \`${SHA}\`\n\n© 2026 HEROESGPT"
+          gh release create "$TAG" "/tmp/quiz-app-manager.apk" "/tmp/app-release.apk" \
+            --title "quiz-app-manager ${TAG}" --notes "$(echo -e "$NOTES")" --latest
